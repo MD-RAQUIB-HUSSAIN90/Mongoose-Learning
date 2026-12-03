@@ -15,3 +15,13 @@ const userSchema = new mongoose.Schema({
   email: String,
   age: Number,
 });
+
+const User = mongoose.model("User", userSchema);
+
+const user1 = new User({
+  name: "John Doe",
+  email: "jhn123@gmail.in",
+  age: 25,
+});
+
+user1.save();
